@@ -1,7 +1,7 @@
 #CS113-692
 ##6910451422
 
-##Week 1
+##Week 1\n
 1.การสร้าง Repository และเชื่อมต่อ Repository ของ Github เข้ากับไฟล์งาน
 2.การ compile ไฟล์นามสกุล.c และการprint output
 3.type ของตัวแปร :
