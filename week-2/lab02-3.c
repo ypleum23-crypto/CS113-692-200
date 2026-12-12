@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main(void) {
+    int i = 0;
+
+    while (i < 5) {
+        i += 2;
+    }
+    printf("%d\n", i);
+    return 0;
+}
+//พิมพ์ 6
+//ใน while loop, i เพิ่มที่ละ 2
